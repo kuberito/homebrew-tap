@@ -9,23 +9,23 @@ class Kuberito < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kuberito/kuberito/releases/download/v0.2.0/kuberito_0.2.0_darwin_arm64.tar.gz"
-      sha256 "69162ed40a49604bd81ab167b0f853b8ae34cee2546b1c63769fdb075ea6df15"
+      url "https://github.com/kuberito/kuberito/releases/download/v0.2.1/kuberito_0.2.1_darwin_arm64.tar.gz"
+      sha256 "bcf14e52975e541300a997631f2bd7de19587c8192c83026c972322c8d4b8243"
     end
     on_intel do
-      url "https://github.com/kuberito/kuberito/releases/download/v0.2.0/kuberito_0.2.0_darwin_amd64.tar.gz"
-      sha256 "515622cafda682db5b8a9563c70f890e2c0e2ecffdbe84300db26f03ad3bdf5f"
+      url "https://github.com/kuberito/kuberito/releases/download/v0.2.1/kuberito_0.2.1_darwin_amd64.tar.gz"
+      sha256 "0a1167bc9dd6e30b9bf09d5aa8534e65388d53fe504679bed8fb23ccc81b37ed"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kuberito/kuberito/releases/download/v0.2.0/kuberito_0.2.0_linux_arm64.tar.gz"
-      sha256 "3e57874f5a8d2276d1afbc8f2f6a0867a7a3974601d014b12b31ae34101ce6d4"
+      url "https://github.com/kuberito/kuberito/releases/download/v0.2.1/kuberito_0.2.1_linux_arm64.tar.gz"
+      sha256 "54565fa36ee9a6dc7a4bfa65620f7374817917109338652c7a05c230adbe6f68"
     end
     on_intel do
-      url "https://github.com/kuberito/kuberito/releases/download/v0.2.0/kuberito_0.2.0_linux_amd64.tar.gz"
-      sha256 "5b5f4cc85a062ba92e4418d98cdfc72f4b93721b3e9b75d1036fc191c696ee2e"
+      url "https://github.com/kuberito/kuberito/releases/download/v0.2.1/kuberito_0.2.1_linux_amd64.tar.gz"
+      sha256 "c67e8bb0aca65f32fefba97dd7f99b1634ac6d422e3edb588bb30dff900157d6"
     end
   end
 
